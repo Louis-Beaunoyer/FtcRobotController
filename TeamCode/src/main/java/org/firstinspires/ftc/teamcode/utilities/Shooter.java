@@ -20,7 +20,7 @@ public class Shooter {
     }
     public void runShooter() {
         if (gamepad1.left_trigger > 0.01) {
-            Shooter_Motor.setPower(gamepad1.left_trigger);
+            Shooter_Motor.setPower(gamepad1.left_trigger*1.5);
             servo.setPower(1);
         }
         else {
