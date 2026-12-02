@@ -16,7 +16,7 @@ public class Intake {
     }
 
     public void RunIntake() {
-        if (gamepad1.right_trigger > 0.1) {
+        if (gamepad1.right_trigger > 0.01) {
             intakeMotor.setPower(-gamepad1.right_trigger);
         }
         else {
